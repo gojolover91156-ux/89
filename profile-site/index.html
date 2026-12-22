@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#09090f" />
+  <meta name="description" content="A personal profile page." />
+  <title>yourname — profile</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="background-glow"></div>
+  <main class="profile-card">
+    <div class="cover"></div>
+    <section class="profile-content">
+      <img class="avatar" src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=240&h=240&fit=crop&crop=faces" alt="Profile avatar">
+      <div class="identity">
+        <div class="name-row">
+          <h1>yourname</h1>
+          <span class="verified" title="Verified">✦</span>
+        </div>
+        <p class="handle">@yourhandle</p>
+      </div>
+      <p class="bio">Building things, collecting moments.<br>Welcome to my little corner of the internet.</p>
+
+      <div class="status"><span class="status-dot"></span> probably listening to music</div>
+
+      <div class="link-list">
+        <a class="link-card" href="https://github.com/" target="_blank" rel="noopener noreferrer">
+          <span class="link-icon">⌘</span><span><b>GitHub</b><small>My projects & code</small></span><span class="arrow">↗</span>
+        </a>
+        <a class="link-card" href="https://instagram.com/" target="_blank" rel="noopener noreferrer">
+          <span class="link-icon">◎</span><span><b>Instagram</b><small>Photos & updates</small></span><span class="arrow">↗</span>
+        </a>
+        <a class="link-card" href="https://discord.com/" target="_blank" rel="noopener noreferrer">
+          <span class="link-icon">◈</span><span><b>Discord</b><small>Come say hello</small></span><span class="arrow">↗</span>
+        </a>
+      </div>
+
+      <footer><span>© <span id="year"></span> yourname</span><span>made with care <i>♥</i></span></footer>
+    </section>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
